@@ -43,19 +43,25 @@ This project exposes a **REST API for jokes** over HTTP using `cpp-httplib` and 
   "timestamp": "2025-11-21 22:17:04",
   "joke": "Why do programmers prefer dark mode? Because light attracts bugs!"
 }
+```
+---
 
-🖥️ How It Works
+## 🖥️ How It Works
 
 Backend Flow
 Jokes_log.json → C++ API → Render Cloud → Returns JSON → Frontend fetch() → Display on screen
 
-Frontend Logic
+---
+
+## Frontend Logic
 
 fetch("https://render-deployment-aydy.onrender.com/random")
   .then(res => res.json())
   .then(data => showJoke(data.joke));
 
-🚀 Features
+---
+
+## 🚀 Features
 
 ✔ View random jokes
 ✔ Count jokes in database
@@ -63,25 +69,33 @@ fetch("https://render-deployment-aydy.onrender.com/random")
 ✔ CORS enabled → works with external frontend
 ✔ Fully deployed backend + frontend in the cloud
 
-👤 Author
+---
+
+## 👤 Author
 
 Dhanush H
 Backend Developer (C++ • API Design • Cloud Deployments)
 
 💬 “I didn’t build this in one day — I showed up every day.”
 
-⭐ Support the Project
+---
+
+### ⭐ Support the Project
 
 If this project helped you learn something,
 please consider giving the repository a Star ⭐ on GitHub — it really motivates continued progress!
 
+---
 
-🛠 Future Enhancements (coming soon)
+## 🛠 Future Enhancements (coming soon)
 
 🔜 Add jokes via POST request
 🔜 User authentication
 🔜 SQL database support
 🔜 Mobile UI version
 
-🙏 Thank you for checking out my project!
+---
 
+### 🙏 Thank you for checking out my project!
+
+---
